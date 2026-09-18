@@ -118,3 +118,32 @@ Canvas      Screen Space - Overlay · HUD(Script)
 
 ## 6. 참고 자료
 - 수업 자료: 2주차 PPT
+
+
+# Week 3
+
+<p>
+<h3>SRP On + Atlas On</h3> <br>
+프레임이 안정적이고 성능 효율적인거 같음<br>
+<image src="Images/SRP On + Atlas On.png"></image>
+</p>
+
+<p>
+<h3>SRP Off + Atlas On</h3> <br>
+프레임이 안정적인거 같긴 한데 좀 성능이 별로임<br>
+<image src="Images/SRP On + Atlas On.png"></image>
+</p>
+
+<p>
+<h3>SRP On + Atlas Off</h3> <br>
+성능이 약간 중간인데 프레임이 이상하게 뜀<br>
+<image src="Images/SRP On + Atlas On.png"></image>
+</p>
+
+<p>
+<h3>SRP Off + Atlas Off</h3> <br>
+프레임도 뛰고 성능도 별로임. 개판인듯;<br>
+<image src="Images/SRP On + Atlas On.png"></image>
+</p>
+
+뭔가 SRP는 성능 좋아지는거고, Atlas는 안정성? 인거같다.
