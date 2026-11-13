@@ -1,0 +1,4 @@
+﻿BeforePdf.unity는 실행 직전 씬의 복사본입니다.
+Assets 및 ProjectSettings 아래 *.bytes는 표시된 원래 경로의 파일 백업입니다.
+전체 복구 시 씬과 해당 파일들을 함께 복원하세요. 메타 파일은 교체하지 않습니다.
+원래 씬: Assets/Scenes/SampleScene.unity

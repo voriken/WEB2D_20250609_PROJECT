@@ -1,0 +1,17 @@
+﻿8주차 PDF 씬 설정 적용 결과 — 2026-11-13 13:59:15
+씬: Assets/Scenes/SampleScene.unity
+적용 전 백업: Assets/CG2Week8/Backup/PDF_20261113_135914_980
+필드: 원본에서 다시 칠하기, 테마 씬 톤 끄기 (테마가 없으면 건너뜀)
+환경광: Ground/Wall RGB 115,140,255 · 0.06 / Default/Entity/FX RGB 178,199,255 · 0.15
+횃불: (-5,0) · RGB 255,171,89 · 2.5 · 반경 0.5/9 · Falloff 0.15
+가로등: (-9,4.5), (9,-4.5) · RGB 166,209,255 · 1.8 · 각도 20/100 · 반경 9
+투사체: 반경 2.5 · 1.5 · 노멀맵/그림자 끔
+기둥: 6개 위치 70칸 · CompositeCollider2D · 도형 수 18
+랜턴: Player 자식 · RGB 255,171,89 · 1.8 · 반경 0.5/7 · Falloff 0.15
+횃불/가로등 2개/랜턴: Shadows 켬 · Strength 1 · Softness 0.3 · Shadow Falloff 0.5
+Linear · Multiply · Light Render Scale 0.5 · Light/Shadow Render Textures 16/1
+Play 중 L=조명 비교, K=그림자 비교, WASD=플레이어 이동
+
+측정 #1~#6, 전후 캡처, GIF/영상은 이 메뉴에서 실행하지 않습니다.
+PDF의 예시 측정값은 실제 결과로 기록하지 않았습니다.
+#1은 적용 전 상태에서 측정해야 합니다. 적용 후에는 Play 중 1-4/2-4/3-3/4-2/5-1/5-2로 측정과 캡처를 실행할 수 있습니다.
