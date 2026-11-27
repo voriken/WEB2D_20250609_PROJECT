@@ -1,0 +1,5 @@
+SUCCESS
+Shader compiled; all four properties present.
+Enemy prefab and 1 scene renderers updated.
+SampleScene saved.
+SUCCESS: immediate flash, timeScale=0 recovery, repeated hits, disable cancellation, pool reuse, material cleanup.
