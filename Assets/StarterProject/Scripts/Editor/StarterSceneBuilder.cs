@@ -123,10 +123,10 @@ public static class StarterSceneBuilder
 
         var hpB = MkSlider(cgo.transform, "HpBar",  new Vector2(10, -10), new Vector2(260, 20), new Color(0.8f, 0.15f, 0.15f));
         var exB = MkSlider(cgo.transform, "ExpBar", new Vector2(10, -36), new Vector2(200, 14), new Color(0.2f, 0.6f,  1f));
-        var scT = MkTMP(cgo.transform, "ScoreText", new Vector2(-10, -10), new Vector2(200, 30), TextAlignmentOptions.TopRight);
-        var lvT = MkTMP(cgo.transform, "LevelText", new Vector2(-10, -40), new Vector2(200, 30), TextAlignmentOptions.TopRight);
+        var scT = MkTMP(cgo.transform, "ScoreText", new Vector2(-10, -10), new Vector2(200, 30), TextAlignmentOptions.TopRight, Vector2.one);
+        var lvT = MkTMP(cgo.transform, "LevelText", new Vector2(-10, -40), new Vector2(200, 30), TextAlignmentOptions.TopRight, Vector2.one);
         // [v6 fix] TopCenter → Top (TMPro에 TopCenter 없음)
-        var tmT = MkTMP(cgo.transform, "TimeText",  new Vector2(0,   -10), new Vector2(200, 30), TextAlignmentOptions.Top);
+        var tmT = MkTMP(cgo.transform, "TimeText",  new Vector2(0,   -10), new Vector2(200, 30), TextAlignmentOptions.Top, new Vector2(0.5f, 1));
         scT.text = "Score:0"; lvT.text = "Lv.1"; tmT.text = "0s";
 
         var gop = MkPanel(cgo.transform, "GameOverPanel", new Color(0, 0, 0, 0.75f));
@@ -162,10 +162,12 @@ public static class StarterSceneBuilder
         return go;
     }
 
-    static TextMeshProUGUI MkTMP(Transform p, string n, Vector2 pos, Vector2 sz, TextAlignmentOptions a)
+    static TextMeshProUGUI MkTMP(Transform p, string n, Vector2 pos, Vector2 sz, TextAlignmentOptions a, Vector2? anchor = null)
     {
         var go = new GameObject(n); go.transform.SetParent(p, false);
-        var rt = go.AddComponent<RectTransform>(); rt.anchoredPosition = pos; rt.sizeDelta = sz;
+        var rt = go.AddComponent<RectTransform>();
+        if (anchor.HasValue) rt.anchorMin = rt.anchorMax = rt.pivot = anchor.Value;
+        rt.anchoredPosition = pos; rt.sizeDelta = sz;
         var t  = go.AddComponent<TextMeshProUGUI>(); t.alignment = a; t.fontSize = 18; t.color = Color.white;
         return t;
     }
